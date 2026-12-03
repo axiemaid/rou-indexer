@@ -1,0 +1,9 @@
+{
+  "name": "rou-indexer",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@gorillapool/js-junglebus": "^0.4.4",
+    "express": "^4.18.0"
+  }
+}
